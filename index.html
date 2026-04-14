@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discount Engine</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <form>
+        <h1>Discount Engine</h1>
+
+        <label for="purchaseAmount">Purchase amount</label>
+        <input id="purchaseAmount" type="number" placeholder="$">
+
+        <label for="hasCoupon">Do you have a coupon?</label>
+        <select id="hasCoupon">
+            <option value="true">True</option>
+            <option value="false">False</option>
+        </select>
+
+        <button type="button" onclick="calculateDiscount()">Calculate</button>
+
+        <p id="result"></p>
+    </form>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20250120/pngtree-apple-cute-pattern-wallpaper-image_16929316.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+form {
+    background: rgba(255, 0, 0, 0.9);
+    padding: 25px;
+    margin: 100px auto;
+    width: 320px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+}
